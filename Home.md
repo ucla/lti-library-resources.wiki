@@ -42,7 +42,7 @@ File structure:
 ## Adding new features
 
 ### Creating a new backend route
-1. Create a function in 📁`/src/server/models/mediaqueries.js` to get raw data from the database or update data into the database
+1. Create a function in 📁`/src/server/models/queries.js` to get raw data from the database or update data into the database
 2. In the appropriate service in 📁`/src/server/services`, call the query function and modify/format data as needed
 3. Create the backend route in 📁`/src/server/api/` that calls the service and returns what's returned from the service
 4. On the frontend, use Axios HTTP request to the route
